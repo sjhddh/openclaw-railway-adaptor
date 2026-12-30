@@ -7,7 +7,7 @@
 #
 # Upstream image: https://github.com/openclaw/openclaw/pkgs/container/openclaw
 
-FROM ghcr.io/openclaw/openclaw@sha256:909fb2622dd9aa6bf7f64357ecab1a697e03cf2b708fa61ee47658e7ab4c15ae
+FROM ghcr.io/openclaw/openclaw@sha256:64a7b4e0aea60590a18c7c9d4361985adada95776f295b78c30b3cb457f55017
 
 USER root
 
